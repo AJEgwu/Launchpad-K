@@ -1,0 +1,366 @@
+# Implementation Plan
+
+- [x] 1. Initialize project structure and core configuration
+  - Create React + Vite + TypeScript project with TailwindCSS
+  - Configure TypeScript with strict mode and path aliases
+  - Set up TailwindCSS with custom design tokens (colors, spacing, typography)
+  - Install core dependencies: zustand, react-router-dom, lucide-react
+  - Create folder structure: components, services, stores, types, data, utils
+  - _Requirements: 9.5, 11.4_
+
+- [x] 2. Implement type definitions and data models
+  - Create TypeScript interfaces for StudentProfile, Roadmap, Track, Phase, Milestone
+  - Define Opportunity, FitScore, InterviewSession, and ChatMessage types
+  - Create validation schemas using Zod for runtime type checking
+  - _Requirements: 1.4, 2.3, 9.1_
+
+- [x] 3. Build local storage service and state management
+  - [x] 3.1 Create storage service with localStorage and IndexedDB fallback
+    - Implement save, load, delete, and clear operations
+    - Add error handling for QuotaExceededError
+    - Create data export and import utilities
+    - _Requirements: 9.1, 9.2, 9.3, 9.4_
+  - [x] 3.2 Set up Zustand stores with persistence
+    - Create userStore for student profile management
+    - Create roadmapStore for roadmap state and milestone tracking
+    - Create chatStore for Career Copilot message history
+    - Create interviewStore for interview session data
+    - Configure automatic localStorage sync for each store
+    - _Requirements: 1.4, 2.5, 5.5, 6.5_
+
+- [x] 4. Create static data catalogs
+  - [x] 4.1 Build skills catalog JSON
+    - Define role-to-skills mappings for SWE, Data, Cyber, PM, UX roles
+    - Create skill-to-resource mappings with learning materials
+    - Add sponsor tags for Fidelity, Toyota, Verizon, McDonald's, PepsiCo, American Airlines
+    - _Requirements: 3.1, 3.2, 10.4_
+  - [x] 4.2 Create opportunities dataset
+    - Generate 15-20 mock opportunities with varied roles and companies
+    - Include required skills, preferred skills, location type, and sponsor tags
+    - Ensure coverage of all major role types and sponsors
+    - _Requirements: 4.1, 10.1_
+  - [x] 4.3 Build mock analytics data
+    - Create sample multi-student data for analytics dashboard
+    - Include role popularity, skill gaps, and engagement metrics
+    - _Requirements: 8.1, 8.2, 8.3_
+
+- [-] 5. Implement LLM service integration
+  - [x] 5.1 Create LLM service with OpenAI API integration
+    - Set up API client with error handling and retry logic
+    - Implement generateRoadmap method with structured prompt
+    - Implement chatResponse method with context injection
+    - Implement generateInterviewQuestions method
+    - Implement evaluateAnswer method with scoring rubric
+    - _Requirements: 2.1, 5.2, 6.2, 6.4_
+  - [x] 5.2 Build mock LLM service for demo/offline mode
+    - Create template-based roadmap generation
+    - Implement pre-scripted chat responses
+    - Generate static interview questions by role
+    - Provide mock evaluation scores
+    - _Requirements: 9.5_
+
+- [x] 6. Build shared UI components
+  - Create Button component with primary, secondary, and ghost variants
+  - Create Card component with rounded corners and shadow
+  - Create Modal component for dialogs
+  - Create LoadingSpinner component
+  - Create ProgressIndicator component for multi-step flows
+  - Ensure all components support keyboard navigation and ARIA labels
+  - _Requirements: 11.1, 11.2, 11.3_
+
+- [x] 7. Implement onboarding flow
+  - [x] 7.1 Create onboarding UI components
+    - Build OnboardingFlow component with multi-step form
+    - Create QuestionStep component for each onboarding question
+    - Implement form validation for required fields
+    - Add progress indicator showing current step
+    - _Requirements: 1.1, 1.2, 1.5_
+  - [x] 7.2 Wire onboarding to state and storage
+    - Connect form to userStore
+    - Persist profile data to localStorage on completion
+    - Navigate to roadmap generation after completion
+    - _Requirements: 1.4_
+  - [x] 7.3 Handle "I am not sure" role selection
+    - Implement logic to suggest roles based on interests and major
+    - Display role suggestions with descriptions
+    - Allow user to select from suggestions or enter custom roles
+    - _Requirements: 1.3_
+
+- [x] 8. Build roadmap generation and display
+  - [x] 8.1 Create roadmap service
+    - Implement generateRoadmap function calling LLM service
+    - Add fallback to template-based generation on error
+    - Parse and validate LLM response against Roadmap schema
+    - _Requirements: 2.1, 2.3_
+  - [x] 8.2 Build roadmap UI components
+    - Create RoadmapView with phase columns or timeline layout
+    - Build PhaseColumn component to group milestones
+    - Create MilestoneCard with name, description, skills, projects, and status
+    - Add SkillTag component with sponsor highlighting
+    - Implement visual completion indicators and progress percentage
+    - _Requirements: 2.4_
+  - [x] 8.3 Implement milestone interaction
+    - Add click handler to toggle milestone status (not_started → in_progress → completed)
+    - Update roadmapStore on status change
+    - Persist status changes to localStorage
+    - Update UI to reflect new status immediately
+    - _Requirements: 2.5_
+
+- [x] 9. Create skill and resource display
+  - [x] 9.1 Build resource matching logic
+    - Create function to fetch resources for a given skill from catalog
+    - Filter resources by sponsor tags when applicable
+    - _Requirements: 3.2, 3.4_
+  - [x] 9.2 Implement skill detail view
+    - Display key skills for selected role
+    - Show 3-5 recommended learning resources per milestone
+    - Highlight sponsor-aligned resources with visual flags
+    - Add "Add to Roadmap" action for missing skills
+    - _Requirements: 3.3, 3.5_
+
+- [x] 10. Implement opportunity matching system
+  - [x] 10.1 Create fit score calculation utility
+    - Implement calculateFitScore function with weighted scoring (70% required, 30% preferred)
+    - Calculate matching skills and missing skills
+    - Return structured FitScore object
+    - _Requirements: 4.2, 4.3_
+  - [x] 10.2 Build opportunity ranking service
+    - Create rankOpportunities function to score and sort opportunities
+    - Limit results to top 10 matches
+    - _Requirements: 4.5_
+  - [x] 10.3 Create opportunity UI components
+    - Build OpportunityList component with ranked opportunities
+    - Create OpportunityCard showing title, company, location, role type
+    - Implement FitScoreIndicator with percentage and visual bar
+    - Display matching skills as tags
+    - Show missing skills with "Add to Roadmap" action
+    - _Requirements: 4.3, 4.4_
+  - [x] 10.4 Wire opportunities to student profile
+    - Connect OpportunityList to userStore and roadmapStore
+    - Recalculate fit scores when student completes milestones
+    - Update UI reactively when scores change
+    - _Requirements: 4.4_
+
+- [x] 11. Build Career Copilot chatbot
+  - [x] 11.1 Create chat UI components
+    - Build ChatInterface with message list and input area
+    - Create MessageBubble component for user and assistant messages
+    - Add SuggestionChips for common queries
+    - Implement auto-scroll to latest message
+    - _Requirements: 5.1_
+  - [x] 11.2 Implement chat service logic
+    - Create sendMessage function that calls LLM service with context
+    - Include current student profile and roadmap in each request
+    - Parse LLM response for suggested actions (roadmap updates)
+    - _Requirements: 5.2, 5.3_
+  - [x] 11.3 Wire chat to roadmap updates
+    - Detect roadmap modification suggestions in chat responses
+    - Prompt user to apply suggested changes
+    - Update roadmapStore when user accepts suggestions
+    - Persist changes to localStorage
+    - _Requirements: 5.4_
+  - [x] 11.4 Add chat history persistence
+    - Save messages to chatStore
+    - Persist chat history to localStorage
+    - Load previous messages on component mount
+    - _Requirements: 5.5_
+
+- [x] 12. Implement Interview Studio
+  - [x] 12.1 Create interview UI components
+    - Build InterviewStudio with role selection dropdown
+    - Create QuestionPrompt component displaying current question
+    - Build AnswerInput with multi-line text area
+    - Create FeedbackPanel showing score, feedback, and improvements
+    - _Requirements: 6.1, 6.3_
+  - [x] 12.2 Implement interview session flow
+    - Generate questions on role selection using LLM service
+    - Display questions one at a time or all at once (configurable)
+    - Submit answer for evaluation when user clicks "Submit"
+    - Display evaluation results with score and feedback
+    - _Requirements: 6.2, 6.4_
+  - [x] 12.3 Persist interview sessions
+    - Save completed sessions to interviewStore
+    - Store questions, answers, scores, and feedback
+    - Persist to localStorage
+    - Display session history in Interview Studio
+    - _Requirements: 6.5_
+
+- [x] 13. Build portfolio view
+  - [x] 13.1 Create portfolio UI components
+    - Build PortfolioView with clean, link-style layout
+    - Create SkillsSection displaying skills with proficiency levels
+    - Build ProjectsSection showing completed milestone projects
+    - Create ReadinessScore component for each target role
+    - _Requirements: 7.1, 7.2_
+  - [x] 13.2 Implement portfolio data aggregation
+    - Extract completed milestones from roadmapStore
+    - Collect tagged skills from completed milestones
+    - Gather projects from milestone descriptions
+    - Calculate readiness score based on completion percentage
+    - Pull interview scores from interviewStore
+    - _Requirements: 7.1_
+  - [x] 13.3 Wire portfolio to live updates
+    - Subscribe to roadmapStore and interviewStore changes
+    - Recalculate portfolio data when milestones or interviews complete
+    - Update UI reactively
+    - _Requirements: 7.4_
+  - [x] 13.4 Add portfolio export functionality
+    - Create "Share Portfolio" button
+    - Generate shareable JSON or PDF (future enhancement)
+    - Copy portfolio URL to clipboard
+    - _Requirements: 7.5_
+
+- [x] 14. Create analytics dashboard
+  - [x] 14.1 Build analytics UI components
+    - Create AnalyticsDashboard layout
+    - Build RolePopularityChart using Recharts
+    - Create SkillGapSummary with top missing skills
+    - Display engagement statistics
+    - _Requirements: 8.1, 8.2, 8.3, 8.4_
+  - [x] 14.2 Implement analytics data processing
+    - Load mock analytics data from JSON
+    - Calculate role popularity percentages
+    - Aggregate skill gaps across mock students
+    - Format data for chart rendering
+    - _Requirements: 8.5_
+
+- [x] 15. Implement routing and navigation
+  - Set up React Router with route definitions
+  - Create LandingPage with hero section and "Get Started" CTA
+  - Build Dashboard as main hub after onboarding
+  - Implement ProtectedRoute wrapper requiring completed profile
+  - Create navigation component with links to all major views
+  - Add 404 page for invalid routes
+  - _Requirements: 1.1, 9.4_
+
+- [x] 16. Add sponsor alignment features
+  - [x] 16.1 Implement sponsor tagging in UI
+    - Add sponsor badges to resources in milestone cards
+    - Display sponsor logos or names on opportunity cards
+    - Create sponsor filter in opportunities view
+    - _Requirements: 10.1, 10.2_
+  - [x] 16.2 Ensure sponsor transparency
+    - Label all sponsor-aligned content as "Sponsored" or "Partner track"
+    - Add disclaimer that sponsor content is suggested, not required
+    - Allow users to hide or filter sponsor content
+    - _Requirements: 10.3_
+
+- [x] 17. Implement explainability features
+  - [x] 17.1 Add recommendation explanations
+    - Display reasoning for role recommendations in onboarding
+    - Show which profile attributes contributed to fit scores
+    - Explain why specific resources are suggested
+    - _Requirements: 12.1, 12.4_
+  - [x] 17.2 Enable profile editing and regeneration
+    - Create "Edit Profile" page with form pre-filled with current data
+    - Add "Regenerate Roadmap" button after profile edits
+    - Confirm with user before overwriting existing roadmap
+    - _Requirements: 12.2, 12.3_
+  - [x] 17.3 Add suggestion disclaimer
+    - Display notice that recommendations are suggestions, not guarantees
+    - Include disclaimer on landing page and in onboarding
+    - _Requirements: 12.5_
+
+- [x] 18. Ensure accessibility compliance
+  - [x] 18.1 Implement keyboard navigation
+    - Ensure all interactive elements are keyboard accessible
+    - Add visible focus indicators with high contrast
+    - Support Tab, Enter, Escape, and Arrow keys appropriately
+    - _Requirements: 11.2_
+  - [x] 18.2 Add ARIA labels and semantic HTML
+    - Use semantic HTML5 elements (nav, main, section, article)
+    - Add aria-label to all buttons and interactive elements
+    - Implement aria-live regions for dynamic content updates
+    - Add role attributes where needed
+    - _Requirements: 11.1_
+  - [x] 18.3 Verify color contrast
+    - Test all text against backgrounds for 4.5:1 contrast ratio
+    - Ensure CTA buttons meet 3:1 contrast for large text
+    - Use browser DevTools or axe to validate
+    - _Requirements: 11.1_
+
+- [x] 19. Add error handling and loading states
+  - [x] 19.1 Implement error boundaries
+    - Create FeatureErrorBoundary component
+    - Wrap major sections (Roadmap, Chat, Interview, Opportunities)
+    - Display user-friendly error messages with retry option
+    - _Requirements: 9.5_
+  - [x] 19.2 Add loading states
+    - Show LoadingSpinner during LLM API calls
+    - Display skeleton screens for roadmap and opportunities while loading
+    - Add loading indicators to buttons during async operations
+    - _Requirements: 11.5_
+  - [x] 19.3 Handle LLM service errors
+    - Implement retry logic with exponential backoff
+    - Fall back to mock/template responses on repeated failures
+    - Display clear error messages to users
+    - _Requirements: 9.5_
+
+- [x] 20. Optimize performance
+  - [x] 20.1 Implement code splitting
+    - Lazy load RoadmapView, InterviewStudio, AnalyticsDashboard
+    - Add Suspense boundaries with loading fallbacks
+    - _Requirements: 11.4_
+  - [x] 20.2 Add memoization
+    - Wrap MilestoneCard, OpportunityCard in React.memo
+    - Use useMemo for expensive calculations (fit scores, rankings)
+    - Use useCallback for event handlers passed to child components
+    - _Requirements: 11.4_
+  - [ ]* 20.3 Verify bundle size
+    - Run build and check gzipped bundle size
+    - Ensure initial bundle is under 300KB
+    - Use webpack-bundle-analyzer to identify large dependencies
+    - _Requirements: 11.4_
+
+- [ ] 21. Create landing page with branding
+  - Build hero section with "Launch your tech journey" headline
+  - Add rocket/launch-themed SVG illustration using brand colors
+  - Create feature cards for "Your Roadmap", "Skill Milestones", "Opportunities Nearby"
+  - Implement organic shapes (stars, waves, squiggles) as decorative elements
+  - Add "Get Started" CTA button linking to onboarding
+  - Ensure responsive design for mobile and desktop
+  - _Requirements: 1.1_
+
+- [ ] 22. Polish UI and design system
+  - Apply consistent spacing using design tokens
+  - Ensure all buttons use defined variants (primary, secondary, ghost)
+  - Add rounded corners and shadows to cards
+  - Implement hover and active states for interactive elements
+  - Add smooth transitions for state changes
+  - Verify responsive breakpoints for mobile, tablet, desktop
+  - _Requirements: 11.3, 11.4_
+
+- [ ] 23. Add data management utilities
+  - Create "Clear All Data" function in settings
+  - Implement data export to JSON file
+  - Build data import from JSON file with validation
+  - Add confirmation dialogs for destructive actions
+  - _Requirements: 9.1, 9.2, 9.3, 9.4_
+
+- [ ] 24. Final integration and testing
+  - [ ] 24.1 Test complete user flow
+    - Complete onboarding with test profile
+    - Verify roadmap generation and display
+    - Test milestone completion and persistence
+    - Use Career Copilot to adjust roadmap
+    - Complete interview session and verify scoring
+    - Check portfolio updates with completed milestones
+    - View opportunities and fit scores
+    - _Requirements: All_
+  - [ ] 24.2 Test data persistence
+    - Complete actions and close browser
+    - Reopen application and verify all data restored
+    - Test localStorage quota handling
+    - _Requirements: 9.4_
+  - [ ] 24.3 Test error scenarios
+    - Simulate LLM API failures
+    - Test with invalid data inputs
+    - Verify error boundaries catch errors
+    - Ensure fallback mechanisms work
+    - _Requirements: 9.5_
+  - [ ]* 24.4 Run accessibility audit
+    - Use axe DevTools to scan all pages
+    - Test keyboard navigation through entire app
+    - Verify screen reader compatibility
+    - Fix any identified issues
+    - _Requirements: 11.1, 11.2_

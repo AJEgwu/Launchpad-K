@@ -1,0 +1,362 @@
+{
+  "summary": {
+    "totalStudents": 247,
+    "activeStudents": 189,
+    "completedRoadmaps": 42,
+    "averageCompletionRate": 34,
+    "lastUpdated": "2025-11-07T10:00:00Z"
+  },
+  "rolePopularity": [
+    {
+      "role": "SWE",
+      "roleName": "Software Engineer",
+      "count": 98,
+      "percentage": 39.7,
+      "trend": "up"
+    },
+    {
+      "role": "Data",
+      "roleName": "Data Analyst/Scientist",
+      "count": 67,
+      "percentage": 27.1,
+      "trend": "up"
+    },
+    {
+      "role": "Cyber",
+      "roleName": "Cybersecurity Specialist",
+      "count": 41,
+      "percentage": 16.6,
+      "trend": "stable"
+    },
+    {
+      "role": "PM",
+      "roleName": "Product Manager",
+      "count": 28,
+      "percentage": 11.3,
+      "trend": "up"
+    },
+    {
+      "role": "UX",
+      "roleName": "UX/UI Designer",
+      "count": 13,
+      "percentage": 5.3,
+      "trend": "stable"
+    }
+  ],
+  "skillGaps": [
+    {
+      "skill": "cloud",
+      "skillName": "Cloud Computing",
+      "missingCount": 156,
+      "percentage": 63.2,
+      "relatedRoles": ["SWE", "Data", "Cyber"],
+      "priority": "high"
+    },
+    {
+      "skill": "machine-learning",
+      "skillName": "Machine Learning",
+      "missingCount": 134,
+      "percentage": 54.3,
+      "relatedRoles": ["Data", "SWE"],
+      "priority": "high"
+    },
+    {
+      "skill": "data-structures",
+      "skillName": "Data Structures & Algorithms",
+      "missingCount": 112,
+      "percentage": 45.3,
+      "relatedRoles": ["SWE", "Data"],
+      "priority": "high"
+    },
+    {
+      "skill": "security-fundamentals",
+      "skillName": "Security Fundamentals",
+      "missingCount": 98,
+      "percentage": 39.7,
+      "relatedRoles": ["Cyber", "SWE"],
+      "priority": "medium"
+    },
+    {
+      "skill": "agile",
+      "skillName": "Agile Methodologies",
+      "missingCount": 87,
+      "percentage": 35.2,
+      "relatedRoles": ["PM", "SWE"],
+      "priority": "medium"
+    },
+    {
+      "skill": "user-research",
+      "skillName": "User Research",
+      "missingCount": 76,
+      "percentage": 30.8,
+      "relatedRoles": ["UX", "PM"],
+      "priority": "medium"
+    },
+    {
+      "skill": "ci-cd",
+      "skillName": "CI/CD & DevOps",
+      "missingCount": 71,
+      "percentage": 28.7,
+      "relatedRoles": ["SWE"],
+      "priority": "low"
+    },
+    {
+      "skill": "figma",
+      "skillName": "Figma",
+      "missingCount": 65,
+      "percentage": 26.3,
+      "relatedRoles": ["UX"],
+      "priority": "low"
+    },
+    {
+      "skill": "networking",
+      "skillName": "Computer Networking",
+      "missingCount": 59,
+      "percentage": 23.9,
+      "relatedRoles": ["Cyber"],
+      "priority": "medium"
+    },
+    {
+      "skill": "product-strategy",
+      "skillName": "Product Strategy",
+      "missingCount": 52,
+      "percentage": 21.1,
+      "relatedRoles": ["PM"],
+      "priority": "low"
+    }
+  ],
+  "engagementMetrics": {
+    "averageSessionsPerStudent": 8.4,
+    "averageMilestonesCompleted": 5.2,
+    "chatInteractions": 1847,
+    "interviewSessionsCompleted": 312,
+    "portfolioViews": 156,
+    "opportunityApplications": 423
+  },
+  "sponsorEngagement": [
+    {
+      "sponsor": "fidelity",
+      "sponsorName": "Fidelity Investments",
+      "interactions": 487,
+      "opportunityViews": 234,
+      "resourceClicks": 253,
+      "topRoles": ["SWE", "Data", "Cyber"]
+    },
+    {
+      "sponsor": "verizon",
+      "sponsorName": "Verizon",
+      "interactions": 398,
+      "opportunityViews": 189,
+      "resourceClicks": 209,
+      "topRoles": ["SWE", "Cyber"]
+    },
+    {
+      "sponsor": "mcdonalds",
+      "sponsorName": "McDonald's Corporation",
+      "interactions": 312,
+      "opportunityViews": 156,
+      "resourceClicks": 156,
+      "topRoles": ["PM", "Data", "UX"]
+    },
+    {
+      "sponsor": "pepsico",
+      "sponsorName": "PepsiCo",
+      "interactions": 289,
+      "opportunityViews": 134,
+      "resourceClicks": 155,
+      "topRoles": ["Data", "PM"]
+    },
+    {
+      "sponsor": "toyota",
+      "sponsorName": "Toyota Connected",
+      "interactions": 267,
+      "opportunityViews": 123,
+      "resourceClicks": 144,
+      "topRoles": ["SWE", "UX"]
+    },
+    {
+      "sponsor": "american-airlines",
+      "sponsorName": "American Airlines",
+      "interactions": 245,
+      "opportunityViews": 112,
+      "resourceClicks": 133,
+      "topRoles": ["SWE", "PM", "Cyber"]
+    }
+  ],
+  "completionRatesByRole": [
+    {
+      "role": "SWE",
+      "roleName": "Software Engineer",
+      "averageCompletion": 38,
+      "studentsWithRoadmap": 98,
+      "studentsCompleted": 19
+    },
+    {
+      "role": "Data",
+      "roleName": "Data Analyst/Scientist",
+      "averageCompletion": 35,
+      "studentsWithRoadmap": 67,
+      "studentsCompleted": 12
+    },
+    {
+      "role": "Cyber",
+      "roleName": "Cybersecurity Specialist",
+      "averageCompletion": 29,
+      "studentsWithRoadmap": 41,
+      "studentsCompleted": 6
+    },
+    {
+      "role": "PM",
+      "roleName": "Product Manager",
+      "averageCompletion": 31,
+      "studentsWithRoadmap": 28,
+      "studentsCompleted": 3
+    },
+    {
+      "role": "UX",
+      "roleName": "UX/UI Designer",
+      "averageCompletion": 27,
+      "studentsWithRoadmap": 13,
+      "studentsCompleted": 2
+    }
+  ],
+  "timeSeriesData": [
+    {
+      "month": "2025-05",
+      "newStudents": 34,
+      "activeStudents": 112,
+      "milestonesCompleted": 287
+    },
+    {
+      "month": "2025-06",
+      "newStudents": 41,
+      "activeStudents": 134,
+      "milestonesCompleted": 356
+    },
+    {
+      "month": "2025-07",
+      "newStudents": 38,
+      "activeStudents": 156,
+      "milestonesCompleted": 412
+    },
+    {
+      "month": "2025-08",
+      "newStudents": 29,
+      "activeStudents": 167,
+      "milestonesCompleted": 478
+    },
+    {
+      "month": "2025-09",
+      "newStudents": 52,
+      "activeStudents": 189,
+      "milestonesCompleted": 534
+    },
+    {
+      "month": "2025-10",
+      "newStudents": 45,
+      "activeStudents": 201,
+      "milestonesCompleted": 612
+    },
+    {
+      "month": "2025-11",
+      "newStudents": 8,
+      "activeStudents": 189,
+      "milestonesCompleted": 98
+    }
+  ],
+  "demographicInsights": {
+    "institutionTypes": [
+      {
+        "type": "HBCU",
+        "count": 89,
+        "percentage": 36.0
+      },
+      {
+        "type": "Community College",
+        "count": 67,
+        "percentage": 27.1
+      },
+      {
+        "type": "State University",
+        "count": 54,
+        "percentage": 21.9
+      },
+      {
+        "type": "Private University",
+        "count": 37,
+        "percentage": 15.0
+      }
+    ],
+    "graduationYears": [
+      {
+        "year": "2026",
+        "count": 112,
+        "percentage": 45.3
+      },
+      {
+        "year": "2027",
+        "count": 78,
+        "percentage": 31.6
+      },
+      {
+        "year": "2025",
+        "count": 34,
+        "percentage": 13.8
+      },
+      {
+        "year": "2028",
+        "count": 23,
+        "percentage": 9.3
+      }
+    ],
+    "skillLevels": [
+      {
+        "level": "beginner",
+        "count": 134,
+        "percentage": 54.3
+      },
+      {
+        "level": "intermediate",
+        "count": 89,
+        "percentage": 36.0
+      },
+      {
+        "level": "advanced",
+        "count": 24,
+        "percentage": 9.7
+      }
+    ]
+  },
+  "topLearningResources": [
+    {
+      "resourceTitle": "CS50 Introduction to Computer Science",
+      "clicks": 234,
+      "completions": 67,
+      "sponsorTag": null
+    },
+    {
+      "resourceTitle": "Fidelity Tech Academy - Algorithms Track",
+      "clicks": 189,
+      "completions": 45,
+      "sponsorTag": "fidelity"
+    },
+    {
+      "resourceTitle": "Google Data Analytics Certificate",
+      "clicks": 167,
+      "completions": 52,
+      "sponsorTag": null
+    },
+    {
+      "resourceTitle": "Verizon Web Development Bootcamp",
+      "clicks": 145,
+      "completions": 38,
+      "sponsorTag": "verizon"
+    },
+    {
+      "resourceTitle": "CompTIA Security+ Certification",
+      "clicks": 123,
+      "completions": 29,
+      "sponsorTag": null
+    }
+  ]
+}

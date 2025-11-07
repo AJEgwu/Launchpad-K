@@ -1,0 +1,881 @@
+{
+  "roles": {
+    "SWE": {
+      "name": "Software Engineer",
+      "description": "Build and maintain software applications and systems",
+      "requiredSkills": ["data-structures", "algorithms", "git", "web-basics", "programming-fundamentals"],
+      "optionalSkills": ["cloud", "testing", "ci-cd", "databases", "api-design"],
+      "sponsors": ["fidelity", "verizon", "toyota"]
+    },
+    "Data": {
+      "name": "Data Analyst/Scientist",
+      "description": "Analyze data and build insights to drive business decisions",
+      "requiredSkills": ["python", "sql", "statistics", "data-visualization", "excel"],
+      "optionalSkills": ["machine-learning", "r-programming", "tableau", "big-data", "data-cleaning"],
+      "sponsors": ["fidelity", "mcdonalds", "pepsico"]
+    },
+    "Cyber": {
+      "name": "Cybersecurity Specialist",
+      "description": "Protect systems and networks from security threats",
+      "requiredSkills": ["networking", "security-fundamentals", "linux", "cryptography", "risk-assessment"],
+      "optionalSkills": ["penetration-testing", "incident-response", "cloud-security", "compliance", "threat-intelligence"],
+      "sponsors": ["fidelity", "verizon", "american-airlines"]
+    },
+    "PM": {
+      "name": "Product Manager",
+      "description": "Define product strategy and guide development teams",
+      "requiredSkills": ["product-strategy", "user-research", "agile", "communication", "data-analysis"],
+      "optionalSkills": ["roadmapping", "stakeholder-management", "market-research", "prototyping", "metrics"],
+      "sponsors": ["mcdonalds", "pepsico", "american-airlines"]
+    },
+    "UX": {
+      "name": "UX/UI Designer",
+      "description": "Design user experiences and interfaces for digital products",
+      "requiredSkills": ["design-principles", "figma", "user-research", "wireframing", "prototyping"],
+      "optionalSkills": ["interaction-design", "accessibility", "design-systems", "usability-testing", "html-css"],
+      "sponsors": ["toyota", "mcdonalds", "american-airlines"]
+    }
+  },
+  "skills": {
+    "data-structures": {
+      "name": "Data Structures & Algorithms",
+      "category": "technical",
+      "description": "Fundamental computer science concepts for efficient problem solving",
+      "resources": [
+        {
+          "title": "CS50 Introduction to Computer Science",
+          "url": "https://cs50.harvard.edu/x/",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "LeetCode Practice Problems",
+          "url": "https://leetcode.com/",
+          "type": "practice",
+          "sponsorTag": null
+        },
+        {
+          "title": "Fidelity Tech Academy - Algorithms Track",
+          "url": "https://fidelity.com/tech-academy",
+          "type": "course",
+          "sponsorTag": "fidelity"
+        }
+      ]
+    },
+    "algorithms": {
+      "name": "Algorithms",
+      "category": "technical",
+      "description": "Problem-solving techniques and computational thinking",
+      "resources": [
+        {
+          "title": "Introduction to Algorithms (MIT OpenCourseWare)",
+          "url": "https://ocw.mit.edu/courses/introduction-to-algorithms/",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "HackerRank Algorithm Challenges",
+          "url": "https://www.hackerrank.com/domains/algorithms",
+          "type": "practice",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "git": {
+      "name": "Git & Version Control",
+      "category": "technical",
+      "description": "Collaborate on code using version control systems",
+      "resources": [
+        {
+          "title": "Git & GitHub for Beginners",
+          "url": "https://www.freecodecamp.org/news/git-and-github-for-beginners/",
+          "type": "tutorial",
+          "sponsorTag": null
+        },
+        {
+          "title": "GitHub Learning Lab",
+          "url": "https://lab.github.com/",
+          "type": "interactive",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "web-basics": {
+      "name": "Web Development Basics",
+      "category": "technical",
+      "description": "HTML, CSS, JavaScript fundamentals",
+      "resources": [
+        {
+          "title": "freeCodeCamp Responsive Web Design",
+          "url": "https://www.freecodecamp.org/learn/responsive-web-design/",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn",
+          "type": "documentation",
+          "sponsorTag": null
+        },
+        {
+          "title": "Verizon Web Development Bootcamp",
+          "url": "https://verizon.com/careers/bootcamp",
+          "type": "bootcamp",
+          "sponsorTag": "verizon"
+        }
+      ]
+    },
+    "programming-fundamentals": {
+      "name": "Programming Fundamentals",
+      "category": "technical",
+      "description": "Core programming concepts in any language",
+      "resources": [
+        {
+          "title": "Python for Everybody",
+          "url": "https://www.py4e.com/",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Codecademy Learn Programming",
+          "url": "https://www.codecademy.com/",
+          "type": "interactive",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "cloud": {
+      "name": "Cloud Computing",
+      "category": "technical",
+      "description": "AWS, Azure, or GCP fundamentals",
+      "resources": [
+        {
+          "title": "AWS Cloud Practitioner Essentials",
+          "url": "https://aws.amazon.com/training/",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Toyota Cloud Infrastructure Program",
+          "url": "https://toyota.com/tech-training",
+          "type": "program",
+          "sponsorTag": "toyota"
+        }
+      ]
+    },
+    "testing": {
+      "name": "Software Testing",
+      "category": "technical",
+      "description": "Unit testing, integration testing, and QA practices",
+      "resources": [
+        {
+          "title": "Testing JavaScript",
+          "url": "https://testingjavascript.com/",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Fidelity Quality Engineering Track",
+          "url": "https://fidelity.com/qa-program",
+          "type": "program",
+          "sponsorTag": "fidelity"
+        }
+      ]
+    },
+    "ci-cd": {
+      "name": "CI/CD & DevOps",
+      "category": "technical",
+      "description": "Continuous integration and deployment practices",
+      "resources": [
+        {
+          "title": "GitHub Actions Tutorial",
+          "url": "https://docs.github.com/en/actions",
+          "type": "documentation",
+          "sponsorTag": null
+        },
+        {
+          "title": "Jenkins Getting Started",
+          "url": "https://www.jenkins.io/doc/tutorials/",
+          "type": "tutorial",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "databases": {
+      "name": "Database Management",
+      "category": "technical",
+      "description": "SQL and NoSQL database concepts",
+      "resources": [
+        {
+          "title": "SQL for Data Science",
+          "url": "https://www.coursera.org/learn/sql-for-data-science",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "MongoDB University",
+          "url": "https://university.mongodb.com/",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "api-design": {
+      "name": "API Design & Development",
+      "category": "technical",
+      "description": "RESTful APIs and microservices",
+      "resources": [
+        {
+          "title": "REST API Design Best Practices",
+          "url": "https://restfulapi.net/",
+          "type": "documentation",
+          "sponsorTag": null
+        },
+        {
+          "title": "Verizon API Development Workshop",
+          "url": "https://verizon.com/developer-workshop",
+          "type": "workshop",
+          "sponsorTag": "verizon"
+        }
+      ]
+    },
+    "python": {
+      "name": "Python Programming",
+      "category": "technical",
+      "description": "Python for data analysis and scripting",
+      "resources": [
+        {
+          "title": "Python for Data Science Handbook",
+          "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+          "type": "book",
+          "sponsorTag": null
+        },
+        {
+          "title": "Real Python Tutorials",
+          "url": "https://realpython.com/",
+          "type": "tutorial",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "sql": {
+      "name": "SQL",
+      "category": "technical",
+      "description": "Query and manipulate relational databases",
+      "resources": [
+        {
+          "title": "SQLZoo Interactive Tutorial",
+          "url": "https://sqlzoo.net/",
+          "type": "interactive",
+          "sponsorTag": null
+        },
+        {
+          "title": "PepsiCo Data Analytics Program",
+          "url": "https://pepsico.com/data-program",
+          "type": "program",
+          "sponsorTag": "pepsico"
+        }
+      ]
+    },
+    "statistics": {
+      "name": "Statistics",
+      "category": "technical",
+      "description": "Statistical analysis and probability",
+      "resources": [
+        {
+          "title": "Khan Academy Statistics",
+          "url": "https://www.khanacademy.org/math/statistics-probability",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Statistics for Data Science",
+          "url": "https://www.coursera.org/specializations/statistics",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "data-visualization": {
+      "name": "Data Visualization",
+      "category": "technical",
+      "description": "Create charts and dashboards to communicate insights",
+      "resources": [
+        {
+          "title": "D3.js Data Visualization",
+          "url": "https://d3js.org/",
+          "type": "library",
+          "sponsorTag": null
+        },
+        {
+          "title": "Tableau Public Training",
+          "url": "https://public.tableau.com/en-us/s/resources",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "McDonald's Business Intelligence Track",
+          "url": "https://mcdonalds.com/bi-training",
+          "type": "program",
+          "sponsorTag": "mcdonalds"
+        }
+      ]
+    },
+    "excel": {
+      "name": "Excel & Spreadsheets",
+      "category": "technical",
+      "description": "Advanced Excel for data analysis",
+      "resources": [
+        {
+          "title": "Excel Skills for Business",
+          "url": "https://www.coursera.org/specializations/excel",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Microsoft Excel Training",
+          "url": "https://support.microsoft.com/en-us/excel",
+          "type": "documentation",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "machine-learning": {
+      "name": "Machine Learning",
+      "category": "technical",
+      "description": "Build predictive models and AI systems",
+      "resources": [
+        {
+          "title": "Andrew Ng's Machine Learning Course",
+          "url": "https://www.coursera.org/learn/machine-learning",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Fidelity AI/ML Fellowship",
+          "url": "https://fidelity.com/ml-fellowship",
+          "type": "program",
+          "sponsorTag": "fidelity"
+        }
+      ]
+    },
+    "r-programming": {
+      "name": "R Programming",
+      "category": "technical",
+      "description": "Statistical computing with R",
+      "resources": [
+        {
+          "title": "R for Data Science",
+          "url": "https://r4ds.had.co.nz/",
+          "type": "book",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "tableau": {
+      "name": "Tableau",
+      "category": "technical",
+      "description": "Business intelligence and analytics platform",
+      "resources": [
+        {
+          "title": "Tableau Desktop Specialist Certification",
+          "url": "https://www.tableau.com/learn/certification",
+          "type": "certification",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "big-data": {
+      "name": "Big Data Technologies",
+      "category": "technical",
+      "description": "Hadoop, Spark, and distributed computing",
+      "resources": [
+        {
+          "title": "Big Data Specialization",
+          "url": "https://www.coursera.org/specializations/big-data",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "data-cleaning": {
+      "name": "Data Cleaning & Preparation",
+      "category": "technical",
+      "description": "Transform and prepare data for analysis",
+      "resources": [
+        {
+          "title": "Data Cleaning with Python",
+          "url": "https://realpython.com/python-data-cleaning-numpy-pandas/",
+          "type": "tutorial",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "networking": {
+      "name": "Computer Networking",
+      "category": "technical",
+      "description": "Network protocols, architecture, and troubleshooting",
+      "resources": [
+        {
+          "title": "CompTIA Network+ Certification",
+          "url": "https://www.comptia.org/certifications/network",
+          "type": "certification",
+          "sponsorTag": null
+        },
+        {
+          "title": "Verizon Network Engineering Program",
+          "url": "https://verizon.com/network-training",
+          "type": "program",
+          "sponsorTag": "verizon"
+        }
+      ]
+    },
+    "security-fundamentals": {
+      "name": "Security Fundamentals",
+      "category": "technical",
+      "description": "Core cybersecurity concepts and practices",
+      "resources": [
+        {
+          "title": "CompTIA Security+ Certification",
+          "url": "https://www.comptia.org/certifications/security",
+          "type": "certification",
+          "sponsorTag": null
+        },
+        {
+          "title": "Cybrary Security Fundamentals",
+          "url": "https://www.cybrary.it/",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "linux": {
+      "name": "Linux System Administration",
+      "category": "technical",
+      "description": "Command line and Linux server management",
+      "resources": [
+        {
+          "title": "Linux Journey",
+          "url": "https://linuxjourney.com/",
+          "type": "interactive",
+          "sponsorTag": null
+        },
+        {
+          "title": "Linux Foundation Training",
+          "url": "https://training.linuxfoundation.org/",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "cryptography": {
+      "name": "Cryptography",
+      "category": "technical",
+      "description": "Encryption, hashing, and secure communications",
+      "resources": [
+        {
+          "title": "Cryptography I (Stanford)",
+          "url": "https://www.coursera.org/learn/crypto",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Fidelity Security Engineering Track",
+          "url": "https://fidelity.com/security-track",
+          "type": "program",
+          "sponsorTag": "fidelity"
+        }
+      ]
+    },
+    "risk-assessment": {
+      "name": "Risk Assessment",
+      "category": "technical",
+      "description": "Identify and evaluate security risks",
+      "resources": [
+        {
+          "title": "NIST Cybersecurity Framework",
+          "url": "https://www.nist.gov/cyberframework",
+          "type": "documentation",
+          "sponsorTag": null
+        },
+        {
+          "title": "American Airlines Cyber Risk Program",
+          "url": "https://aa.com/cyber-training",
+          "type": "program",
+          "sponsorTag": "american-airlines"
+        }
+      ]
+    },
+    "penetration-testing": {
+      "name": "Penetration Testing",
+      "category": "technical",
+      "description": "Ethical hacking and vulnerability assessment",
+      "resources": [
+        {
+          "title": "Offensive Security Certified Professional (OSCP)",
+          "url": "https://www.offensive-security.com/pwk-oscp/",
+          "type": "certification",
+          "sponsorTag": null
+        },
+        {
+          "title": "HackTheBox Practice Platform",
+          "url": "https://www.hackthebox.com/",
+          "type": "practice",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "incident-response": {
+      "name": "Incident Response",
+      "category": "technical",
+      "description": "Handle and recover from security incidents",
+      "resources": [
+        {
+          "title": "SANS Incident Handler's Handbook",
+          "url": "https://www.sans.org/white-papers/",
+          "type": "documentation",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "cloud-security": {
+      "name": "Cloud Security",
+      "category": "technical",
+      "description": "Secure cloud infrastructure and applications",
+      "resources": [
+        {
+          "title": "AWS Security Fundamentals",
+          "url": "https://aws.amazon.com/training/",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "compliance": {
+      "name": "Compliance & Regulations",
+      "category": "technical",
+      "description": "GDPR, HIPAA, SOC 2, and other standards",
+      "resources": [
+        {
+          "title": "Compliance Training Resources",
+          "url": "https://www.isaca.org/",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "threat-intelligence": {
+      "name": "Threat Intelligence",
+      "category": "technical",
+      "description": "Analyze and respond to emerging threats",
+      "resources": [
+        {
+          "title": "MITRE ATT&CK Framework",
+          "url": "https://attack.mitre.org/",
+          "type": "documentation",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "product-strategy": {
+      "name": "Product Strategy",
+      "category": "business",
+      "description": "Define product vision and roadmap",
+      "resources": [
+        {
+          "title": "Product Management Fundamentals",
+          "url": "https://www.coursera.org/learn/product-management",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "McDonald's Product Leadership Program",
+          "url": "https://mcdonalds.com/product-program",
+          "type": "program",
+          "sponsorTag": "mcdonalds"
+        }
+      ]
+    },
+    "user-research": {
+      "name": "User Research",
+      "category": "business",
+      "description": "Understand user needs through research methods",
+      "resources": [
+        {
+          "title": "User Research Methods",
+          "url": "https://www.nngroup.com/articles/which-ux-research-methods/",
+          "type": "article",
+          "sponsorTag": null
+        },
+        {
+          "title": "Interaction Design Foundation",
+          "url": "https://www.interaction-design.org/",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "agile": {
+      "name": "Agile Methodologies",
+      "category": "business",
+      "description": "Scrum, Kanban, and agile practices",
+      "resources": [
+        {
+          "title": "Scrum.org Training",
+          "url": "https://www.scrum.org/",
+          "type": "certification",
+          "sponsorTag": null
+        },
+        {
+          "title": "PepsiCo Agile Excellence Program",
+          "url": "https://pepsico.com/agile-training",
+          "type": "program",
+          "sponsorTag": "pepsico"
+        }
+      ]
+    },
+    "communication": {
+      "name": "Professional Communication",
+      "category": "soft-skill",
+      "description": "Written and verbal communication skills",
+      "resources": [
+        {
+          "title": "Business Communication Skills",
+          "url": "https://www.coursera.org/learn/communication-skills",
+          "type": "course",
+          "sponsorTag": null
+        },
+        {
+          "title": "Toastmasters International",
+          "url": "https://www.toastmasters.org/",
+          "type": "organization",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "data-analysis": {
+      "name": "Data Analysis",
+      "category": "technical",
+      "description": "Analyze data to inform decisions",
+      "resources": [
+        {
+          "title": "Google Data Analytics Certificate",
+          "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+          "type": "certification",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "roadmapping": {
+      "name": "Product Roadmapping",
+      "category": "business",
+      "description": "Create and communicate product plans",
+      "resources": [
+        {
+          "title": "Product Roadmap Fundamentals",
+          "url": "https://www.productplan.com/learn/",
+          "type": "tutorial",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "stakeholder-management": {
+      "name": "Stakeholder Management",
+      "category": "business",
+      "description": "Align and communicate with stakeholders",
+      "resources": [
+        {
+          "title": "Stakeholder Management Guide",
+          "url": "https://www.pmi.org/learning/library/stakeholder-management-task-project-success-7736",
+          "type": "article",
+          "sponsorTag": null
+        },
+        {
+          "title": "American Airlines Leadership Development",
+          "url": "https://aa.com/leadership-program",
+          "type": "program",
+          "sponsorTag": "american-airlines"
+        }
+      ]
+    },
+    "market-research": {
+      "name": "Market Research",
+      "category": "business",
+      "description": "Analyze markets and competitive landscape",
+      "resources": [
+        {
+          "title": "Market Research Fundamentals",
+          "url": "https://www.coursera.org/learn/market-research",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "prototyping": {
+      "name": "Prototyping",
+      "category": "design",
+      "description": "Build interactive prototypes to test ideas",
+      "resources": [
+        {
+          "title": "Figma Prototyping Tutorial",
+          "url": "https://help.figma.com/hc/en-us/articles/360040314193",
+          "type": "tutorial",
+          "sponsorTag": null
+        },
+        {
+          "title": "InVision Prototyping",
+          "url": "https://www.invisionapp.com/",
+          "type": "tool",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "metrics": {
+      "name": "Product Metrics & Analytics",
+      "category": "business",
+      "description": "Define and track product success metrics",
+      "resources": [
+        {
+          "title": "Product Analytics Fundamentals",
+          "url": "https://www.reforge.com/",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "design-principles": {
+      "name": "Design Principles",
+      "category": "design",
+      "description": "Fundamental design theory and best practices",
+      "resources": [
+        {
+          "title": "Design Principles Guide",
+          "url": "https://www.interaction-design.org/literature/topics/design-principles",
+          "type": "article",
+          "sponsorTag": null
+        },
+        {
+          "title": "Toyota Design Thinking Workshop",
+          "url": "https://toyota.com/design-workshop",
+          "type": "workshop",
+          "sponsorTag": "toyota"
+        }
+      ]
+    },
+    "figma": {
+      "name": "Figma",
+      "category": "design",
+      "description": "Collaborative design tool for UI/UX",
+      "resources": [
+        {
+          "title": "Figma Official Tutorial",
+          "url": "https://help.figma.com/hc/en-us/categories/360002051613",
+          "type": "tutorial",
+          "sponsorTag": null
+        },
+        {
+          "title": "Figma for Beginners",
+          "url": "https://www.youtube.com/watch?v=FTFaQWZBqQ8",
+          "type": "video",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "wireframing": {
+      "name": "Wireframing",
+      "category": "design",
+      "description": "Create low-fidelity layouts and flows",
+      "resources": [
+        {
+          "title": "Wireframing Best Practices",
+          "url": "https://www.nngroup.com/articles/wireflows/",
+          "type": "article",
+          "sponsorTag": null
+        },
+        {
+          "title": "McDonald's UX Design Bootcamp",
+          "url": "https://mcdonalds.com/ux-bootcamp",
+          "type": "bootcamp",
+          "sponsorTag": "mcdonalds"
+        }
+      ]
+    },
+    "interaction-design": {
+      "name": "Interaction Design",
+      "category": "design",
+      "description": "Design interactive user experiences",
+      "resources": [
+        {
+          "title": "Interaction Design Specialization",
+          "url": "https://www.coursera.org/specializations/interaction-design",
+          "type": "course",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "accessibility": {
+      "name": "Accessibility (A11y)",
+      "category": "design",
+      "description": "Design for users with disabilities",
+      "resources": [
+        {
+          "title": "Web Accessibility Initiative (WAI)",
+          "url": "https://www.w3.org/WAI/",
+          "type": "documentation",
+          "sponsorTag": null
+        },
+        {
+          "title": "American Airlines Inclusive Design Program",
+          "url": "https://aa.com/accessibility-training",
+          "type": "program",
+          "sponsorTag": "american-airlines"
+        }
+      ]
+    },
+    "design-systems": {
+      "name": "Design Systems",
+      "category": "design",
+      "description": "Build and maintain component libraries",
+      "resources": [
+        {
+          "title": "Design Systems Handbook",
+          "url": "https://www.designbetter.co/design-systems-handbook",
+          "type": "book",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "usability-testing": {
+      "name": "Usability Testing",
+      "category": "design",
+      "description": "Test designs with real users",
+      "resources": [
+        {
+          "title": "Usability Testing 101",
+          "url": "https://www.nngroup.com/articles/usability-testing-101/",
+          "type": "article",
+          "sponsorTag": null
+        }
+      ]
+    },
+    "html-css": {
+      "name": "HTML & CSS",
+      "category": "technical",
+      "description": "Front-end web development basics",
+      "resources": [
+        {
+          "title": "HTML & CSS Tutorial",
+          "url": "https://www.w3schools.com/",
+          "type": "tutorial",
+          "sponsorTag": null
+        },
+        {
+          "title": "Toyota Front-End Development Track",
+          "url": "https://toyota.com/frontend-training",
+          "type": "program",
+          "sponsorTag": "toyota"
+        }
+      ]
+    }
+  }
+}
